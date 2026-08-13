@@ -7,5 +7,5 @@ def subtrair(a, b):
 def multiplicar(a, b):
   return a * b
 
-def divisao(a, b):
+def dividir(a, b):
   return a/b
